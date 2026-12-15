@@ -1,0 +1,25 @@
+# 数据集（不随代码分发）
+data/
+*.tar.gz
+
+# 模型权重与运行产物
+*.pth
+*.pt
+results/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 虚拟环境
+venv/
+env/
+.venv/

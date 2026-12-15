@@ -1,0 +1,8 @@
+# 论文原实验环境：Python 3.7.9 / PyTorch 1.7.0 / torchvision 0.8.1 / CUDA 11.2
+# 下列版本为最低要求，代码已对 torch.meshgrid 做跨版本兼容处理。
+torch>=1.7.0
+torchvision>=0.8.1
+numpy>=1.19.0
+pandas>=1.1.0
+tqdm>=4.50.0
+Pillow>=8.0.0
